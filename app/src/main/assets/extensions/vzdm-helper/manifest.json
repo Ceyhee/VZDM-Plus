@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "name": "VZDM+ Helper",
+  "version": "3.2.0",
+  "description": "Smart media sniffer, video player bridge, cookie bridge, and popup shield for VZDM+",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vzdm-helper@vzdm.plus",
+      "strict_min_version": "100.0"
+    }
+  },
+  "permissions": [
+    "geckoViewAddons",
+    "nativeMessaging",
+    "webRequest",
+    "cookies",
+    "tabs",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

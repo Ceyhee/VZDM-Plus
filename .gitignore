@@ -1,0 +1,40 @@
+# Gradle & Build outputs
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# Local environment & signing secrets
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+signing.properties
+
+# Packaged binaries
+*.apk
+*.aab
+*.ap_
+*.idsig
+*.apk.idsig
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
